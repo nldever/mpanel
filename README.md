@@ -42,7 +42,7 @@
 Для установки MPanel выполните одну команду:
 
 ```bash
-curl -fsSL https://api.github.com/repos/nldever/mpanel/releases -o /tmp/mpanel-releases.json && python3 -c 'import json; r=json.load(open("/tmp/mpanel-releases.json")); r=[x for x in r if not x["draft"]]; r.sort(key=lambda x:x["published_at"] or "",reverse=True); a=next((a for x in r for a in x["assets"] if a["name"].endswith(".tar.gz") and "linux" in a["name"].lower()),None); print(a["browser_download_url"] if a else exit(1))' | xargs -r curl -fL -o /tmp/mpanel.tar.gz && mkdir -p /opt/mpanel && tar -xzf /tmp/mpanel.tar.gz -C /opt/mpanel --strip-components=1 && cd /opt/mpanel && chmod +x install.sh && ./install.sh
+curl -fL https://github.com/nldever/mpanel/releases/latest/download/ServerPanel-linux.tar.gz -o /tmp/mpanel.tar.gz && mkdir -p /opt/mpanel && tar -xzf /tmp/mpanel.tar.gz -C /opt/mpanel --strip-components=1 && cd /opt/mpanel && chmod +x install.sh && ./install.sh
 ```
 
 
