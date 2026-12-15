@@ -541,10 +541,8 @@ curl -fsS https://panel.example.com/api/health
 ```
  
 ## Документация
- 
-- [HTTP- и WebSocket-API](docs/API.md)
-- [Удалённые ноды и Node Agent](docs/NODES.md)
-- [Описание агента и протокола](agent/README.md)
+
+- [Удалённые ноды и Node Agent](/NODES.md)
 - [GitHub Releases](https://github.com/nldever/mpanel/releases)
 - [Issues](https://github.com/nldever/mpanel/issues)
  
